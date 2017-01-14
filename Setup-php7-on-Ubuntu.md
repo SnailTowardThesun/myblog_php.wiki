@@ -1,1 +1,2 @@
-# Setup php7 on Ubuntu
+## environment
+* Ubuntu 16.10
