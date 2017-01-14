@@ -1,1 +1,2 @@
-# Setup Nginx on Ubuntu
+## environment
+* ubuntu 16.10
